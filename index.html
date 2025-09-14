@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="./style/projectThreeStyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Memory Game</h1>
+
+        <div class="game-info">
+            <div class="stats">
+                <div class="moves">
+                    <span>Moves:</span>
+                    <span id="moves-count">0</span>
+                </div>
+                <div class="timer">
+                    <span>Time:</span>
+                    <span id="time">00:00</span>
+                </div>
+            </div>
+            <div class="controls">
+                <button id="stop">Stop</button>
+                <button id="start">Start</button>
+            </div>
+        </div>
+
+        <div id="game-container"></div>
+
+        <div class="result-screen" id="result">
+            <div class="result-message">
+                <h2>Game Completed!</h2>
+                <div class="result-details">
+                    <p>Moves: <span id="result-moves"></span></p>
+                    <p>Time: <span id="result-time"></span></p>
+                </div>
+                <button id="play-again">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script/projectThreeScript.js"></script>
+</body>
+
+</html>
